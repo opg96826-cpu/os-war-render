@@ -1,0 +1,927 @@
+{
+  "title": "THE OPERATING SYSTEM WAR",
+  "voiceover": "voiceover.mp3",
+  "duration": 906.0,
+  "stamp": [
+    "SILICON VALLEY",
+    "1975"
+  ],
+  "music": {
+    "epic_from": 592.0,
+    "silence": [
+      [
+        57.3,
+        57.92
+      ],
+      [
+        187.65,
+        188.28
+      ],
+      [
+        331.5,
+        332.14
+      ],
+      [
+        452.75,
+        453.4
+      ],
+      [
+        721.1,
+        721.74
+      ],
+      [
+        835.95,
+        836.56
+      ]
+    ]
+  },
+  "music_db": -16,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "apple_garage",
+        "altair_8800",
+        "macintosh_128k",
+        "xerox_parc_1977",
+        "bill_gates_2004",
+        "ibm_7090"
+      ],
+      "target": "boston_skyline",
+      "year": {
+        "text": "1997",
+        "at": 1.2
+      },
+      "sub": "Macworld \u00b7 Boston",
+      "end": 5.54
+    },
+    {
+      "type": "living",
+      "start": 5.54,
+      "in": "cut",
+      "image": "boston_skyline",
+      "label": "Macworld Boston \u2014 August 1997",
+      "label_at": 6.0,
+      "zoom": 1.09,
+      "pan": 34,
+      "dark": 0.06,
+      "end": 15.76
+    },
+    {
+      "type": "postcard",
+      "start": 15.76,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "steve_jobs_wwdc07",
+          "label": "Steve Jobs returns to Apple"
+        },
+        {
+          "img": "steve_jobs_macworld",
+          "label": "90 days from bankruptcy"
+        }
+      ],
+      "lines": [
+        {
+          "text": "AUGUST 1997",
+          "at": 16.3
+        },
+        {
+          "text": "90 days from bankruptcy",
+          "at": 19.9
+        },
+        {
+          "text": "Not Microsoft's enemy",
+          "at": 29.5
+        }
+      ],
+      "foot": "The speech nobody in Silicon Valley expected",
+      "end": 34.12
+    },
+    {
+      "type": "plates",
+      "start": 34.12,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "bill_gates_2004",
+          "ring_at": 35.02
+        },
+        {
+          "img": "bill_gates_2010",
+          "ring_at": 35.62
+        }
+      ],
+      "card": {
+        "head": "THE ENEMY ON THE SCREEN",
+        "at": 34.52,
+        "lines": [
+          "When Bill Gates appeared above the stage,",
+          "the Apple faithful erupted in deafening boos."
+        ]
+      },
+      "end": 45.94
+    },
+    {
+      "type": "year",
+      "start": 45.94,
+      "in": "blurwash",
+      "image": "msft_aerial",
+      "year": {
+        "text": "1955",
+        "at": 48.0,
+        "side": "right",
+        "info": [
+          "BORN MONTHS APART",
+          "Two rivals who built modern tech"
+        ]
+      },
+      "end": 57.92
+    },
+    {
+      "type": "title",
+      "start": 57.92,
+      "in": "bfly",
+      "title": "THE OS WAR",
+      "sub": "Bill Gates  vs.  Steve Jobs",
+      "at": 58.2,
+      "sub_at": 59.5,
+      "end": 64.72
+    },
+    {
+      "type": "living",
+      "start": 64.72,
+      "in": "blurwash",
+      "image": "altair_8800",
+      "label": "Altair 8800 \u2014 January 1975",
+      "label_at": 65.3,
+      "zoom": 1.08,
+      "pan": -30,
+      "dark": 0.08,
+      "end": 88.04
+    },
+    {
+      "type": "postcard",
+      "start": 88.04,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "seattle_skyline",
+          "label": "Seattle, 1975"
+        },
+        {
+          "img": "floppy_disk",
+          "label": "Software over hardware"
+        }
+      ],
+      "lines": [
+        {
+          "text": "MICRO-SOFT",
+          "at": 88.6
+        },
+        {
+          "text": "Harvard dropout, age 19",
+          "at": 91.5
+        },
+        {
+          "text": "Albuquerque & BASIC",
+          "at": 112.0
+        }
+      ],
+      "foot": "Bill Gates and Paul Allen saw the real fortune in code",
+      "end": 121.06
+    },
+    {
+      "type": "plates",
+      "start": 121.06,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "apple_garage",
+          "ring_at": 121.96
+        },
+        {
+          "img": "apple_i",
+          "ring_at": 122.56
+        }
+      ],
+      "card": {
+        "head": "LOS ALTOS GARAGE, 1976",
+        "at": 121.46,
+        "lines": [
+          "Steve Wozniak engineered the circuit boards.",
+          "Steve Jobs obsessed over every curve and detail."
+        ]
+      },
+      "end": 129.04
+    },
+    {
+      "type": "living",
+      "start": 129.04,
+      "in": "blurwash",
+      "image": "steve_wozniak",
+      "label": "Steve Wozniak \u2014 Apple Co-Founder",
+      "label_at": 129.6,
+      "zoom": 1.07,
+      "pan": 26,
+      "dark": 0.1,
+      "end": 142.0
+    },
+    {
+      "type": "year",
+      "start": 142.0,
+      "in": "blurwash",
+      "image": "apple_ii",
+      "year": {
+        "text": "1977",
+        "at": 146.4,
+        "side": "left",
+        "info": [
+          "APPLE II LAUNCH",
+          "Computing for ordinary families"
+        ]
+      },
+      "end": 155.22
+    },
+    {
+      "type": "postcard",
+      "start": 155.22,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "apple_ii_2",
+          "label": "Closed, seamless integration"
+        },
+        {
+          "img": "floppy_sleeve",
+          "label": "Open software licensing"
+        }
+      ],
+      "lines": [
+        {
+          "text": "TWO PHILOSOPHIES",
+          "at": 155.8
+        },
+        {
+          "text": "Jobs: total control",
+          "at": 161.2
+        },
+        {
+          "text": "Gates: total leverage",
+          "at": 174.3
+        }
+      ],
+      "foot": "Craftsmanship vs. distribution",
+      "end": 188.28
+    },
+    {
+      "type": "title",
+      "start": 188.28,
+      "in": "bfly",
+      "title": "THE RAID",
+      "sub": "Act II \u00b7 Xerox PARC & IBM",
+      "at": 188.5,
+      "sub_at": 189.7,
+      "end": 193.78
+    },
+    {
+      "type": "living",
+      "start": 193.78,
+      "in": "blurwash",
+      "image": "xerox_parc_1977",
+      "label": "Xerox PARC \u2014 Palo Alto, 1979",
+      "label_at": 194.3,
+      "zoom": 1.08,
+      "pan": -32,
+      "dark": 0.06,
+      "end": 199.22
+    },
+    {
+      "type": "postcard",
+      "start": 199.22,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "engelbart_mouse",
+          "label": "Early prototype mouse"
+        },
+        {
+          "img": "xerox_alto",
+          "label": "Xerox Alto workstation"
+        }
+      ],
+      "lines": [
+        {
+          "text": "INVENTING THE FUTURE",
+          "at": 199.8
+        },
+        {
+          "text": "Windows, icons, mouse",
+          "at": 202.0
+        },
+        {
+          "text": "Ethernet & laser print",
+          "at": 206.0
+        }
+      ],
+      "foot": "Xerox traded a tour for pre-IPO Apple stock",
+      "end": 220.44
+    },
+    {
+      "type": "living",
+      "start": 220.44,
+      "in": "blurwash",
+      "image": "xerox_mouse",
+      "label": "The Graphical User Interface",
+      "label_at": 221.0,
+      "zoom": 1.08,
+      "pan": 28,
+      "dark": 0.08,
+      "end": 237.42
+    },
+    {
+      "type": "plates",
+      "start": 237.42,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "apple_lisa",
+          "ring_at": 238.32
+        },
+        {
+          "img": "apple_lisa_2",
+          "ring_at": 238.92
+        }
+      ],
+      "card": {
+        "head": "LISA & THE MACINTOSH",
+        "at": 237.82,
+        "lines": [
+          "First came the overpriced Lisa in 1983.",
+          "Then Jobs took over a rebellious project: the Mac."
+        ]
+      },
+      "end": 251.5
+    },
+    {
+      "type": "year",
+      "start": 251.5,
+      "in": "blurwash",
+      "image": "ibm_7090",
+      "year": {
+        "text": "1980",
+        "at": 252.0,
+        "side": "right",
+        "info": [
+          "IBM KNOCKS ON THE DOOR",
+          "One year to build the IBM PC"
+        ]
+      },
+      "end": 271.68
+    },
+    {
+      "type": "postcard",
+      "start": 271.68,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "ibm_pc_5150",
+          "label": "IBM PC 5150 \u2014 MS-DOS"
+        },
+        {
+          "img": "compaq_portable",
+          "label": "The clone explosion"
+        }
+      ],
+      "lines": [
+        {
+          "text": "NON-EXCLUSIVE",
+          "at": 272.2
+        },
+        {
+          "text": "$75,000 for 86-DOS",
+          "at": 285.0
+        },
+        {
+          "text": "Owned the tollbooth",
+          "at": 321.5
+        }
+      ],
+      "foot": "The greatest business deal of the 20th century",
+      "end": 304.0
+    },
+    {
+      "type": "living",
+      "start": 304.0,
+      "in": "blurwash",
+      "image": "compaq_wordperfect",
+      "label": "IBM-Compatible Clones Multiply",
+      "label_at": 304.6,
+      "zoom": 1.07,
+      "pan": -28,
+      "dark": 0.08,
+      "end": 332.14
+    },
+    {
+      "type": "title",
+      "start": 332.14,
+      "in": "bfly",
+      "title": "THE BETRAYAL",
+      "sub": "Act III \u00b7 Macintosh vs. Windows",
+      "at": 332.4,
+      "sub_at": 333.6,
+      "end": 337.74
+    },
+    {
+      "type": "living",
+      "start": 337.74,
+      "in": "blurwash",
+      "image": "xerox_parc_1",
+      "label": "Silicon Valley \u2014 Late 1983",
+      "label_at": 338.3,
+      "zoom": 1.07,
+      "pan": 30,
+      "dark": 0.08,
+      "end": 353.92
+    },
+    {
+      "type": "year",
+      "start": 353.92,
+      "in": "blurwash",
+      "image": "xerox_parc_2",
+      "year": {
+        "text": "1983",
+        "at": 354.5,
+        "side": "left",
+        "info": [
+          "WINDOWS ANNOUNCED",
+          "Two months before the Mac shipped"
+        ]
+      },
+      "end": 364.6
+    },
+    {
+      "type": "plates",
+      "start": 364.6,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "macintosh_128k",
+          "ring_at": 365.5
+        }
+      ],
+      "card": {
+        "head": "RICH NEIGHBOR XEROX",
+        "at": 365.0,
+        "lines": [
+          "Jobs: 'You're ripping us off!'",
+          "Gates: 'We both broke into Xerox's house.'"
+        ]
+      },
+      "end": 398.22
+    },
+    {
+      "type": "year",
+      "start": 398.22,
+      "in": "blurwash",
+      "image": "ibm_7090_used",
+      "year": {
+        "text": "1984",
+        "at": 398.8,
+        "side": "right",
+        "info": [
+          "BIG BROTHER & THE MAC",
+          "Super Bowl ad \u2014 Jan 1984"
+        ]
+      },
+      "foot": "The most iconic launch in marketing history",
+      "end": 418.38
+    },
+    {
+      "type": "living",
+      "start": 418.38,
+      "in": "blurwash",
+      "image": "john_sculley",
+      "label": "CEO John Sculley vs. Steve Jobs",
+      "label_at": 428.0,
+      "zoom": 1.08,
+      "pan": -24,
+      "dark": 0.1,
+      "end": 439.5
+    },
+    {
+      "type": "plates",
+      "start": 439.5,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "next_cube",
+          "ring_at": 440.4
+        }
+      ],
+      "card": {
+        "head": "1985 \u2014 JOBS OUSTED",
+        "at": 439.9,
+        "lines": [
+          "The board sided with Sculley.",
+          "Jobs resigned and founded NeXT in exile."
+        ]
+      },
+      "end": 453.4
+    },
+    {
+      "type": "title",
+      "start": 453.4,
+      "in": "bfly",
+      "title": "THE EMPIRE",
+      "sub": "Act IV \u00b7 Windows Takes 90%",
+      "at": 453.6,
+      "sub_at": 454.8,
+      "end": 479.68
+    },
+    {
+      "type": "living",
+      "start": 479.68,
+      "in": "blurwash",
+      "image": "msft_sign",
+      "label": "Microsoft \u2014 Redmond, Washington",
+      "label_at": 480.2,
+      "zoom": 1.08,
+      "pan": 28,
+      "dark": 0.08,
+      "end": 498.18
+    },
+    {
+      "type": "postcard",
+      "start": 498.18,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "msft_bldg92",
+          "label": "Windows 3.0, 3.1, and 95"
+        },
+        {
+          "img": "bill_gates_2018",
+          "label": "Richest man on Earth"
+        }
+      ],
+      "lines": [
+        {
+          "text": "WINDOWS 95",
+          "at": 509.0
+        },
+        {
+          "text": "90% of all PCs",
+          "at": 528.0
+        },
+        {
+          "text": "Lines at midnight",
+          "at": 515.0
+        }
+      ],
+      "foot": "Microsoft colonized every office desk on the planet",
+      "end": 539.54
+    },
+    {
+      "type": "living",
+      "start": 539.54,
+      "in": "blurwash",
+      "image": "apple_infinite_sign",
+      "label": "Apple in Chaos \u2014 One Infinite Loop",
+      "label_at": 540.1,
+      "zoom": 1.07,
+      "pan": -28,
+      "dark": 0.1,
+      "end": 556.16
+    },
+    {
+      "type": "plates",
+      "start": 556.16,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "next_webserver",
+          "ring_at": 557.06
+        }
+      ],
+      "card": {
+        "head": "DECEMBER 1996",
+        "at": 556.56,
+        "lines": [
+          "Apple paid $429 million to buy NeXT.",
+          "Within months, Steve Jobs was back."
+        ]
+      },
+      "end": 592.0
+    },
+    {
+      "type": "year",
+      "start": 592.0,
+      "in": "blurwash",
+      "image": "apple_infinite_aerial",
+      "year": {
+        "text": "1997",
+        "at": 595.2,
+        "side": "left",
+        "info": [
+          "$150M MICROSOFT DEAL",
+          "Office for Mac \u00b7 IE default"
+        ]
+      },
+      "end": 630.02
+    },
+    {
+      "type": "living",
+      "start": 630.02,
+      "in": "blurwash",
+      "image": "doj_hq",
+      "label": "U.S. Department of Justice, 1998",
+      "label_at": 630.6,
+      "zoom": 1.08,
+      "pan": 30,
+      "dark": 0.08,
+      "end": 646.52
+    },
+    {
+      "type": "plates",
+      "start": 646.52,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "steve_jobs_alt",
+          "ring_at": 647.42
+        }
+      ],
+      "card": {
+        "head": "U.S. VS. MICROSOFT",
+        "at": 646.92,
+        "lines": [
+          "2000: breakup ordered, later overturned.",
+          "Distracted, Redmond guarded its cash cow."
+        ]
+      },
+      "end": 675.64
+    },
+    {
+      "type": "postcard",
+      "start": 675.64,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "imac_g3",
+          "label": "Bondi-blue iMac G3"
+        },
+        {
+          "img": "jony_ive",
+          "label": "Jony Ive \u2014 design lead"
+        }
+      ],
+      "lines": [
+        {
+          "text": "70% LINE CUT",
+          "at": 679.5
+        },
+        {
+          "text": "Clone program killed",
+          "at": 683.6
+        },
+        {
+          "text": "End of beige boxes",
+          "at": 691.5
+        }
+      ],
+      "foot": "Jobs didn't waste a single second of that window",
+      "end": 694.38
+    },
+    {
+      "type": "living",
+      "start": 694.38,
+      "in": "blurwash",
+      "image": "imac_g3_lineup",
+      "label": "Beyond the Desktop",
+      "label_at": 695.0,
+      "zoom": 1.05,
+      "pan": 20,
+      "dark": 0.06,
+      "end": 698.6
+    },
+    {
+      "type": "postcard",
+      "start": 698.6,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "ipod_2g",
+          "label": "iPod \u2014 1,000 songs"
+        },
+        {
+          "img": "iphone_2g",
+          "label": "Original iPhone, 2007"
+        }
+      ],
+      "lines": [
+        {
+          "text": "2001 TO 2007",
+          "at": 699.2
+        },
+        {
+          "text": "iPod & iTunes Store",
+          "at": 703.8
+        },
+        {
+          "text": "Vista delayed 5 years",
+          "at": 711.2
+        }
+      ],
+      "foot": "Secretly building something radical in Cupertino",
+      "end": 721.74
+    },
+    {
+      "type": "living",
+      "start": 721.74,
+      "in": "grid",
+      "image": "steve_jobs_iphone",
+      "label": "January 9, 2007 \u2014 The iPhone Reveal",
+      "label_at": 722.6,
+      "zoom": 1.06,
+      "pan": 22,
+      "dark": 0.04,
+      "end": 744.64
+    },
+    {
+      "type": "postcard",
+      "start": 744.64,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "blackberry_keys",
+          "label": "No physical keyboard"
+        },
+        {
+          "img": "steve_ballmer",
+          "label": "Steve Ballmer, CEO"
+        }
+      ],
+      "lines": [
+        {
+          "text": "NO CHANCE",
+          "at": 753.8
+        },
+        {
+          "text": "$500 touchscreen phone",
+          "at": 750.5
+        },
+        {
+          "text": "Worst call in business",
+          "at": 761.5
+        }
+      ],
+      "foot": "Steve Ballmer laughed at the iPhone in 2007",
+      "end": 764.64
+    },
+    {
+      "type": "living",
+      "start": 764.64,
+      "in": "blurwash",
+      "image": "iphone_lineup",
+      "label": "The Next Billion Computers",
+      "label_at": 765.2,
+      "zoom": 1.08,
+      "pan": -28,
+      "dark": 0.08,
+      "end": 792.06
+    },
+    {
+      "type": "year",
+      "start": 792.06,
+      "in": "blurwash",
+      "image": "wall_street_sign",
+      "year": {
+        "text": "2010",
+        "at": 792.6,
+        "side": "left",
+        "info": [
+          "MAY 2010 \u00b7 WALL STREET",
+          "Apple passes Microsoft in value"
+        ]
+      },
+      "end": 802.38
+    },
+    {
+      "type": "plates",
+      "start": 802.38,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "steve_jobs_2010",
+          "ring_at": 803.28
+        },
+        {
+          "img": "nyse_facade",
+          "ring_at": 803.88
+        }
+      ],
+      "card": {
+        "head": "OCTOBER 2011",
+        "at": 802.78,
+        "lines": [
+          "Steve Jobs passed away at age 56.",
+          "One last quiet visit with Bill Gates in Palo Alto."
+        ]
+      },
+      "end": 836.56
+    },
+    {
+      "type": "title",
+      "start": 836.56,
+      "in": "bfly",
+      "title": "BOTH WON",
+      "sub": "Epilogue \u00b7 Cloud & Mobile",
+      "at": 836.8,
+      "sub_at": 838.0,
+      "end": 839.5
+    },
+    {
+      "type": "postcard",
+      "start": 839.5,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "msft_ceos_trio",
+          "label": "Gates, Nadella & Ballmer"
+        },
+        {
+          "img": "satya_nadella",
+          "label": "Satya Nadella \u2014 Cloud & AI"
+        }
+      ],
+      "lines": [
+        {
+          "text": "SECOND ACT",
+          "at": 842.6
+        },
+        {
+          "text": "Azure cloud & Office",
+          "at": 848.6
+        },
+        {
+          "text": "AI bet pays off",
+          "at": 853.6
+        }
+      ],
+      "foot": "Microsoft's historic turnaround under Satya Nadella",
+      "end": 856.04
+    },
+    {
+      "type": "living",
+      "start": 856.04,
+      "in": "blurwash",
+      "image": "apple_park_aerial",
+      "label": "Apple Park \u2014 Trillion-Dollar Era",
+      "label_at": 856.6,
+      "zoom": 1.07,
+      "pan": 30,
+      "dark": 0.06,
+      "end": 872.62
+    },
+    {
+      "type": "plates",
+      "start": 872.62,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "apple_park_dusk",
+          "ring_at": 873.52
+        }
+      ],
+      "card": {
+        "head": "1955 \u2014 TWO VISIONS",
+        "at": 873.02,
+        "lines": [
+          "Gates proved open licensing conquers the world.",
+          "Jobs proved total integration redefines it."
+        ]
+      },
+      "end": 902.0
+    },
+    {
+      "type": "endcard",
+      "start": 902.0,
+      "in": "tvoff",
+      "title": "THE OS WAR",
+      "sub": "Bill Gates  vs.  Steve Jobs",
+      "end": 906.0
+    }
+  ]
+}

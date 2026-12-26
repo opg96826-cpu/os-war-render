@@ -1,0 +1,169 @@
+In August of 1997, inside a packed auditorium in Boston, a thin man in a black turtleneck walked onto a stage to face a room full of true believers.
+
+His name was Steve Jobs. Twelve years earlier, the company he co-founded had forced him out. Now he was back — running an Apple Computer that was, by his own later admission, roughly ninety days from going bankrupt.
+
+Then Jobs looked up at a towering screen behind him, and spoke the sentence nobody in Silicon Valley ever thought they would hear.
+
+"Apple has to let go of this notion that for Apple to win, Microsoft has to lose."
+
+A massive video feed flickered to life. And staring down at the furious Apple faithful was the face of their sworn enemy: Bill Gates.
+
+The crowd erupted in deafening boos.
+
+For two decades, these two men — born just months apart in 1955 — had fought the fiercest commercial rivalry in modern technology. A war not just for market share, but over how every human being on Earth would think, work, and communicate through a computer.
+
+This is the story of the Operating System War.
+
+To understand how Steve Jobs and Bill Gates ended up sharing that stage in 1997, you have to rewind twenty-two years, to the moment personal computing was still a hobby for basement tinkerers.
+
+In 1975, a magazine called Popular Electronics put a clunky blue box on its cover: the Altair 8800. It had no screen, no keyboard, and barely enough memory to hold a grocery list. Most executives laughed at it.
+
+In Seattle, a nineteen-year-old Harvard dropout named Bill Gates and his friend Paul Allen saw the future. They didn't care about soldering wires or sculpting plastic cases. They realized hardware would eventually become a cheap commodity. The real power — and the real fortune — lay in the invisible instructions running inside it. Software.
+
+Gates and Allen moved to Albuquerque, wrote a version of the BASIC programming language for the Altair, and founded a tiny partnership they called Micro-Soft.
+
+A year later, a thousand miles southwest in Los Altos, California, two very different young men worked inside a cluttered suburban garage. Steve Wozniak was a quiet electronics genius who built circuit boards for fun. Steve Jobs was a charismatic perfectionist who obsessed over calligraphy, Japanese minimalism, and the exact shade of beige on a plastic case.
+
+In 1976, they founded Apple Computer. A year later, they unveiled the Apple II — the first personal computer designed not just for hobbyists, but for ordinary families, schools, and offices.
+
+From day one, the two companies embodied two completely opposite philosophies of technology.
+
+Jobs believed in total control. Hardware, software, case, screen, and packaging had to be fused together into one seamless work of art. Closed, curated, and unmistakably Apple.
+
+Gates believed in leverage. Why build one expensive machine when you could write the software that ran on everyone else's machines? Open, licensed, and everywhere.
+
+For a few years, both empires grew side by side. Then, in late 1979, a single afternoon inside a quiet research lab in Palo Alto changed everything.
+
+The lab was Xerox PARC — the Palo Alto Research Center. Its engineers had quietly invented the future: overlapping windows on a crisp screen, clickable icons, laser printing, Ethernet networking, and a strange wooden box rolling across the desk called a mouse.
+
+Xerox's executives in New York didn't know what to do with it. They were in the copier business.
+
+So in exchange for allowing Xerox to buy a million dollars' worth of pre-IPO Apple stock, Jobs negotiated a tour. When he saw a mouse move a cursor across a bitmapped screen, he nearly jumped off his chair. Within ten minutes, he knew that every computer in the world would one day look like that.
+
+Apple set out immediately to build a revolutionary machine around this graphical user interface. First came the ambitious but overpriced Lisa. Then came the project Jobs took over personally — a small, affordable, rebellious computer called the Macintosh.
+
+Meanwhile, in 1980, a giant came knocking on Microsoft's door.
+
+IBM — International Business Machines — had decided it could no longer ignore personal computers. It wanted to build its own IBM PC in just one year. It needed an operating system, and it approached a twenty-four-year-old Bill Gates.
+
+There was just one problem: Microsoft didn't have an operating system.
+
+So Gates made what would become the greatest business deal of the twentieth century. He bought a rough-edged clone of an existing system from a small Seattle firm called Seattle Computer Products — paying roughly seventy-five thousand dollars in total for the rights to 86-DOS. Microsoft polished it, renamed it MS-DOS, and licensed it to IBM.
+
+Crucially, Gates insisted on one tiny clause that IBM's executives barely noticed: the license would be non-exclusive. IBM could sell MS-DOS on its PCs, but Microsoft kept the right to sell the exact same operating system to any other computer maker on Earth.
+
+Within months, dozens of clone makers — Compaq, Dell, Gateway, HP — began building IBM-compatible PCs. And every single one of them needed MS-DOS.
+
+Bill Gates didn't have to guess which hardware company would win the PC war. He owned the tollbooth.
+
+Yet Jobs wasn't watching clone makers. He was racing to finish the Macintosh. And because the Mac needed great software to sell, Jobs invited Microsoft into Apple's inner circle, handing Gates's engineers early prototypes of the Mac so they could write Word and Excel.
+
+It was a fateful mistake.
+
+Gates immediately saw the magic of the graphical interface — and realized that command-line MS-DOS would eventually look ancient beside it.
+
+In November of 1983, two months before the Macintosh even shipped, Microsoft announced its own graphical add-on for IBM PCs. It called it Windows.
+
+Steve Jobs was incandescent with rage.
+
+He summoned Bill Gates to Cupertino, stood him in a conference room surrounded by Mac engineers, and shouted: "You're ripping us off! I trusted you, and now you're stealing from us!"
+
+Gates didn't flinch. Pushing his glasses up his nose, he delivered the most famous comeback in Silicon Valley history.
+
+"Well, Steve, I think there's more than one way of looking at it. I think it's more like we both had this rich neighbor named Xerox — and I broke into his house to steal the TV set, and found out that you had already stolen it."
+
+In January of 1984, Apple fought back with the most iconic product launch in marketing history. During the Super Bowl, a dystopian commercial directed by Ridley Scott showed a lone athlete hurling a sledgehammer through a giant screen broadcasting Big Brother — a thinly veiled attack on IBM. Two days later, the Macintosh went on sale.
+
+People wept when they saw it talk and draw. It was astonishing. It was magical.
+
+And it was expensive, slow, and short on memory.
+
+Sales surged, then stalled. Inside Apple's boardroom, tensions exploded between the mercurial founder and CEO John Sculley — the former Pepsi executive Jobs had personally recruited. In 1985, the board sided with Sculley and stripped Jobs of his operating power. Heartbroken and furious, Steve Jobs resigned and sold almost all of his Apple stock.
+
+For the next decade, Bill Gates had the battlefield nearly to himself.
+
+Later in 1985, under pressure from Microsoft — which threatened to stop developing Excel for the Mac — Apple's CEO signed a vaguely worded license granting Microsoft the right to use certain Macintosh visual elements in Windows 1.0.
+
+Windows 1.0 was clumsy and widely mocked. Windows 2.0 was better. When Apple realized Microsoft was turning Windows into a true Mac competitor, Apple sued in 1988, alleging copyright infringement over the "look and feel" of its desktop.
+
+The courtroom battle dragged on for years. In 1994, the courts dealt Apple a crushing defeat, ruling that broad concepts like overlapping windows, icons, and trash cans could not be monopolized by one company.
+
+By then, it didn't even matter.
+
+In 1990, Microsoft had shipped Windows 3.0. In 1992, Windows 3.1. And on August 24, 1995, Microsoft unleashed Windows 95.
+
+People stood in line outside electronics stores at midnight just to buy an operating system. The Rolling Stones' "Start Me Up" blasted from giant speakers while the blue sky and rolling clouds of the Windows logo colonized every office desk on the planet.
+
+At its peak, Microsoft Windows ran on more than ninety percent of the world's personal computers. Bill Gates became the richest man on Earth.
+
+Apple, meanwhile, drifted into chaos. Without Jobs, the company released a confusing maze of beige desktop models — Performas, Quadras, Centrises — and even began licensing its own operating system to third-party clone makers, cannibalizing its highest-margin hardware.
+
+By late 1996, Apple was hemorrhaging hundreds of millions of dollars a quarter. Technology pundits openly predicted its death. Michael Dell was asked onstage what he would do if he ran Apple. His answer was brutal: "I'd shut it down and give the money back to the shareholders."
+
+Desperate for a modern operating system, Apple looked outward — and made a shock decision. In December 1996, it paid four hundred and twenty-nine million dollars to acquire NeXT, the sleek workstation company Steve Jobs had built in exile.
+
+Within months, Jobs was back inside Apple. First as an advisor. Then as interim CEO.
+
+And that brought the story full circle to August 1997 in Boston.
+
+When the boos finally quieted down, Jobs explained the deal. Microsoft would invest one hundred and fifty million dollars in Apple stock, pledge to keep shipping Microsoft Office for the Mac for five years, and drop a wave of lingering patent disputes. In return, Apple would make Internet Explorer the default browser on Macs.
+
+Many Apple fans felt betrayed. Yet Jobs knew something they didn't: Apple didn't need Microsoft to die. Apple needed Microsoft's software to stay alive long enough to reinvent itself.
+
+Meanwhile, Washington was coming for Redmond.
+
+In 1998, the U.S. Department of Justice and twenty state attorneys general sued Microsoft, accusing it of abusing its Windows monopoly to crush rival web browsers like Netscape Navigator.
+
+The antitrust trial turned into a brutal public spectacle. A videotaped deposition showed Bill Gates looking defensive, evasive, and weirdly combative — quibbling over the definition of words like "we" and "compete." In 2000, Judge Thomas Penfield Jackson ordered Microsoft broken into two separate companies.
+
+Microsoft eventually appealed, overturned the breakup order, and settled with the government in 2001. It survived intact — but distracted, cautious, and newly obsessed with protecting its Windows cash cow.
+
+Steve Jobs didn't waste a single second of that window.
+
+He killed seventy percent of Apple's bloated product line. He ended the clone program. He paired up with a soft-spoken British industrial designer named Jony Ive to build the translucent Bondi-blue iMac — proving computers didn't have to be beige boxes.
+
+Then, quietly, Jobs looked beyond the desktop altogether.
+
+In 2001, Apple launched the iPod: a thousand songs in your pocket. In 2003, it launched the iTunes Store, convincing terrified music labels to sell songs for ninety-nine cents.
+
+While Microsoft spent five painful years trying to ship Windows Vista — a bloated, delayed successor to Windows XP — Apple was secretly building something far more radical inside a locked hallway in Cupertino.
+
+On January 9, 2007, Steve Jobs walked onto a stage in San Francisco and announced three revolutionary products: a widescreen iPod with touch controls, a revolutionary mobile phone, and a breakthrough internet communicator.
+
+Then he smiled. "These are not three separate devices. This is one device. And we are calling it iPhone."
+
+Microsoft's CEO, Steve Ballmer — who had taken over from Gates in 2000 — laughed out loud when a reporter asked him about the five-hundred-dollar phone with no physical keyboard.
+
+"There's no chance that the iPhone is going to get any significant market share," Ballmer smirked. "No chance."
+
+It was one of the worst predictions in business history.
+
+The desktop PC war that Bill Gates had won so completely in the 1990s was suddenly becoming a legacy battlefield. The next billion computers wouldn't sit on office desks running Windows. They would live in people's pockets, running sleek, locked-down mobile operating systems powered by app stores.
+
+And this time, Steve Jobs's philosophy of total integration — hardware, software, silicon, and store fused under one roof — crushed every open competitor in its path.
+
+In May of 2010, something once unthinkable happened on Wall Street. Apple surpassed Microsoft in total market value for the first time in more than twenty years.
+
+A year later, after a long battle with cancer, Steve Jobs died at the age of fifty-six. Bill Gates — who had stepped back from daily management to run his foundation — visited Jobs in his final months. The two old rivals sat together in Palo Alto, no longer fighting over Xerox or Windows, trading memories about their kids, their mistakes, and the crazy industry they had built together.
+
+"We grew up together," Jobs had once told Gates. "We've been incredibly lucky."
+
+If the story had ended in 2011, history might have crowned Apple the final, undisputed victor.
+
+Yet technology never stands still.
+
+Under CEO Satya Nadella, Microsoft pulled off one of the greatest second acts in corporate history. It stopped fighting the world to protect Windows boxes, embraced the cloud with Azure, put Office on iPhones and iPads, and placed an early multi-billion-dollar bet on artificial intelligence.
+
+Today, both Microsoft and Apple stand among the most valuable companies ever created — each worth trillions of dollars, still shaping every screen you touch.
+
+And when you step back from the insults, the lawsuits, and the keynote battles, you realize something startling about the Operating System War.
+
+Bill Gates proved that open ecosystems, smart licensing, and relentless distribution can conquer the world faster than perfection alone.
+
+Steve Jobs proved that obsessing over simplicity, integration, and how a product makes a human being feel can bring a company back from the dead — and redefine an entire civilization.
+
+Two boys born in 1955. Two rival visions of the future.
+
+And in the end, the modern world didn't choose just one of them.
+
+We live inside both.
